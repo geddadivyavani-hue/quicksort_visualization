@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quicksort Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Algorithm Visualizer</p>
+          <h1>Quicksort</h1>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span>Swaps</span>
+          <strong id="swapCount">0</strong>
+        </div>
+      </header>
+
+      <section class="controls" aria-label="Visualizer controls">
+        <label>
+          <span>Array Size</span>
+          <input id="sizeControl" type="range" min="18" max="80" value="42">
+        </label>
+        <label>
+          <span>Speed</span>
+          <input id="speedControl" type="range" min="1" max="100" value="55">
+        </label>
+        <div class="buttons">
+          <button id="startBtn" type="button">Start</button>
+          <button id="stopBtn" type="button" disabled>Stop</button>
+          <button id="resetBtn" type="button">Reset</button>
+          <button id="randomBtn" type="button">Random Array</button>
+        </div>
+      </section>
+
+      <section class="visualizer" aria-label="Animated quicksort bars">
+        <div class="bar-stage" id="barStage"></div>
+      </section>
+
+      <footer class="legend" aria-label="Color legend">
+        <span><i class="default"></i>Unsorted</span>
+        <span><i class="pivot"></i>Pivot</span>
+        <span><i class="compare"></i>Compare</span>
+        <span><i class="swap"></i>Swap</span>
+        <span><i class="sorted"></i>Sorted</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
